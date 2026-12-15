@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Repaso</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1 id="titulo">Registro Escolar</h1>
+
+<div class="ejercicio">
+    <h2 class="encabezado" id="subtitulo">Registro</h2>
+
+    <form onsubmit="return false">
+        <h3>Nombre</h3>
+        <input type="text" id="nombres" placeholder="Nombre" required>
+
+        <h3>Materia</h3>
+        <input type="text" id="materia" placeholder="Materia" required>
+        
+        <div id="grupoEstado" style="display:none">
+        <h3>Estado</h3>
+        <label><input type="radio" name="estado" value="Pendiente">Pendiente </label>
+        <label><input type="radio" name="estado" value="Proceso">Proceso </label>
+        <label><input type="radio" name="estado" value="Completada">Completada</label>
+        </div>
+
+
+        <h3>Prioridad</h3>
+        <label><input type="radio" name="prioridad" value="Baja" required> Baja</label>
+        <label><input type="radio" name="prioridad" value="Media"> Media</label>
+        <label><input type="radio" name="prioridad" value="Alta"> Alta</label>
+
+        <div>
+           
+            <button type="button" id="btnEnviar" onclick="solicitarActividad()">Solicitar actividad</button>
+            <button type="reset" onclick="limpiar()">Limpiar</button>
+        </div>
+        
+    </form>
+
+    <p><a class="enlace" href="actividades.html">Ver todos los actividades</a></p>
+    
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

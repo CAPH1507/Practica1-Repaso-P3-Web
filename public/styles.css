@@ -1,0 +1,141 @@
+body {
+    background-color: #101114;
+    color: white;
+    font-family: Arial;
+}
+
+#titulo {
+    text-align: center;
+    color: #D9A66F;
+}
+
+.encabezado {
+    text-align: center;
+    color: #D9A66F;
+}
+
+.ejercicio {
+    background-color: #1C1E24;
+    text-align: center;
+    padding: 20px;
+    margin: 30px auto;
+    border: 1px solid #555555;
+    width: 85%;
+    max-width: 550px;
+}
+
+h3 {
+    color: #D9A66F;
+    margin-top: 25px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    background-color: #30323A;
+    color: white;
+    border: 1px solid #777777;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 80%;
+}
+
+select {
+    padding: 10px;
+    margin: 5px;
+    width: 85%;
+    background-color: #30323A;
+    color: white;
+    border: 1px solid #777777;
+}
+
+textarea {
+    padding: 10px;
+    margin: 5px;
+    width: 80%;
+    height: 70px;
+    background-color: #30323A;
+    color: white;
+    border: 1px solid #777777;
+}
+
+label {
+    margin: 10px;
+    color: white;
+}
+
+button {
+    width: 160px;
+    height: 45px;
+    padding: 10px;
+    margin: 20px;
+    cursor: pointer;
+    background-color: #D9A66F;
+    color: black;
+    border: 1px solid #D9A66F;
+    margin-top: 50px;
+}
+
+button:hover {
+    background-color: #B8834E;
+}
+
+#resultado {
+    color: #90EE90;
+    text-align: center;
+}
+
+#resultado p {
+    margin: 8px;
+}
+
+
+.enlace-boton {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 160px;
+    height: 45px;
+    line-height: 25px;
+    padding: 10px;
+    margin: 10px;
+    background-color: transparent;
+    color: #D9A66F;
+    border: 1px solid #D9A66F;
+    text-decoration: none;
+}
+
+.enlace-boton:hover {
+    background-color: #30323A;
+}
+
+.enlace {
+    color: #D9A66F;
+}
+
+.error {
+    color: #ff7b7b;
+    min-height: 20px;
+}
+
+.barra-sesion {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    color: #D9A66F;
+}
+
+.boton-salir {
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 6px 12px;
+    background-color: transparent;
+    color: #D9A66F;
+}
+
+.boton-salir:hover {
+    background-color: #30323A;
+}

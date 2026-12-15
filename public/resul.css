@@ -1,0 +1,229 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101114;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+#titulo {
+    text-align: center;
+    color: #D9A66F;
+}
+
+.encabezado {
+    text-align: center;
+    color: #D9A66F;
+}
+
+.contenedor {
+    background-color: #38393b;
+    padding: 20px;
+    margin: 30px auto;
+    border: 1px solid #555555;
+    width: 85%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+.contenedor-actividades {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.tarjeta-actividad {
+    background-color: #1C1E24;
+    border: 1px solid #555555;
+    padding: 12px;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.tarjeta-encabezado {
+    margin-bottom: 0;
+    padding: 0;
+    border: none;
+}
+
+.tarjeta-encabezado p {
+    color: #D9A66F;
+    font-size: 13px;
+    font-weight: normal;
+    margin: 3px 0;
+}
+
+.seccion-actividad {
+    margin-bottom: 3px;
+}
+
+.seccion-actividad h4 {
+    color: #D9A66F;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.seccion-actividad p {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    color: white;
+    font-size: 13px;
+    margin: 3px 0;
+    line-height: 1.4;
+}
+
+.tarjeta-actividad .etiqueta {
+    color: #D9A66F;
+    font-style: italic;
+    font-weight: bold;
+    margin-right: 0;
+    flex-shrink: 0;
+}
+
+.detalle-tarjeta {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 0;
+    margin: 5px 0;
+}
+
+.dato-producto {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 5px;
+}
+
+.dato-producto span {
+    color: #D9A66F;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.dato-producto strong {
+    color: white;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.acciones-tarjeta {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px solid #555555;
+}
+
+.boton-modificar,
+.boton-eliminar {
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton-modificar {
+    background-color: #D9A66F;
+    color: #101114;
+    border: none;
+}
+
+.boton-eliminar {
+    background-color: #38393b;
+    color: white;
+    border: 1px solid #777777;
+}
+
+.boton-modificar:hover {
+    background-color: #B8834E;
+}
+
+.boton-eliminar:hover {
+    background-color: #555555;
+}
+
+#mensaje {
+    color: #AAAAAA;
+    text-align: center;
+    margin: 15px 0;
+}
+
+/* CENTRAR BOTÓN NUEVO PEDIDO */
+.acciones {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+    width: 100%;
+}
+
+.enlace-boton {
+    background-color: #D9A66F;
+    color: #101114;
+    padding: 9px 20px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    text-align: center;
+}
+
+.enlace-boton:hover {
+    background-color: #B8834E;
+}
+
+/* Para celulares */
+@media (max-width: 520px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .contenedor {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .contenedor-actividades {
+        width: 100%;
+    }
+
+    .detalle-tarjeta {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .acciones-tarjeta {
+        justify-content: center;
+    }
+}
+
+.barra-sesion {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    color: #D9A66F;
+}
+
+.boton-salir {
+    margin: 0;
+    padding: 6px 12px;
+    cursor: pointer;
+    background-color: transparent;
+    color: #D9A66F;
+    border: 1px solid #D9A66F;
+}
+
+.boton-salir:hover {
+    background-color: #30323A;
+}
